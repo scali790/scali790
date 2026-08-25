@@ -1,16 +1,26 @@
-## Hi there 👋
+# Raphael Scalise
 
-<!--
-**scali790/scali790** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Product Builder
 
-Here are some ideas to get you started:
+I design and ship practical AI products across **voice, web, data and automation**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building SaaS and AI systems for real operational problems — from AI phone assistants and family planning to geospatial intelligence and privacy-focused utilities.
+
+## Selected work
+
+- **[CallPilot AI](https://callpilot.ch)** — AI phone assistant for Swiss SMEs.
+- **[FamilyPlate](https://familyplate.ai)** — AI-powered family meal planning.
+- **Azimuth Deck** — Real-time geospatial intelligence for the DACH market.
+- **[eggPDF](https://eggpdf.com)** — Fast, privacy-focused browser PDF tools.
+
+## What I build with
+
+`AI agents` · `Voice AI` · `TypeScript` · `React / Next.js` · `real-time systems` · `geospatial data` · `local AI` · `automation`
+
+## How I work
+
+**Build → ship → measure → improve.**
+
+---
+
+Most of my production source code is private. Public showcase repositories document selected products and implementation approaches without exposing proprietary code.
