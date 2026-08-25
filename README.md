@@ -10,7 +10,7 @@ Currently building SaaS and AI systems for real operational problems — from AI
 
 - **[CallPilot AI](https://callpilot.ch)** — AI phone assistant for Swiss SMEs.
 - **[FamilyPlate](https://familyplate.ai)** — AI-powered family meal planning.
-- **Azimuth Deck** — Real-time geospatial intelligence for the DACH market.
+- **[Azimuth Deck](https://www.azimuthdeck.com/)** — Operational intelligence workspace for maps, alerts and AI-assisted signal analysis.
 - **[eggPDF](https://eggpdf.com)** — Fast, privacy-focused browser PDF tools.
 
 ## What I build with
