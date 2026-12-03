@@ -8,10 +8,12 @@ Currently building SaaS and AI systems for real operational problems — from AI
 
 ## Selected work
 
-- **[CallPilot AI](https://callpilot.ch)** — AI phone assistant for Swiss SMEs.
-- **[FamilyPlate](https://familyplate.ai)** — AI-powered family meal planning.
-- **[Azimuth Deck](https://www.azimuthdeck.com/)** — Operational intelligence workspace for maps, alerts and AI-assisted signal analysis.
-- **[eggPDF](https://eggpdf.com)** — Fast, privacy-focused browser PDF tools.
+- **[CallPilot AI](https://github.com/scali790/callpilot-ai-showcase)** · Swiss-German voice AI for customer intake and follow-up. [Product](https://callpilot.ch/)
+- **[Kostenklar](https://github.com/scali790/kostenklar-showcase)** · Clearer rental utility statements for Switzerland. [Product](https://www.kostenklar.ch/)
+- **[eggPDF](https://github.com/scali790/eggpdf-showcase)** · Privacy-first PDF tools that process supported documents in the browser. [Product](https://eggpdf.com/)
+- **[FamilyPlate](https://github.com/scali790/familyplate-showcase)** · AI meal planning with household voting, meal swaps and grocery lists. [Product](https://www.familyplate.ai/)
+- **[EvolveCast](https://github.com/scali790/evolvecast-showcase)** · Personalized audio learning sessions. [Product](https://www.evolvecast.ai/)
+- **[Azimuth Deck](https://github.com/scali790/azimuth-deck-showcase)** · Maps, rule-based alerts and AI-assisted signal analysis. [Product](https://www.azimuthdeck.com/)
 
 ## What I build with
 
