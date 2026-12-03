@@ -26,3 +26,5 @@ Currently building SaaS and AI systems for real operational problems — from AI
 ---
 
 Most of my production source code is private. Public showcase repositories document selected products and implementation approaches without exposing proprietary code.
+
+[Public showcase standard](SHOWCASE_STANDARD.md)
